@@ -23,5 +23,5 @@
     "terser": "^5.24.0"
   },
   "author": "Jean Meira",
-  "license": "MIT"
+  "license": "Apache-2.0"
 }
